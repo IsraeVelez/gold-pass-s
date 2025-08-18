@@ -10,6 +10,6 @@ boton.addEventListener("click", () => {
     mensajes[actual].classList.add("visible");
   } else {
     boton.style.display = "none";
-    descargar.style.display = "inline-block"; // Muestra el botón de descarga
+    descargar.style.display = "inline-block";
   }
 });
